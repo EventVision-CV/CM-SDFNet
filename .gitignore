@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.h5
+*.pth
+*.tmp
+checkpoints/
+results/
+.idea/

@@ -1,0 +1,12 @@
+[
+  {
+    "checkpoint": "Gopro_best_model.pth",
+    "max_absolute_output_difference": 0.0,
+    "input_size": 32
+  },
+  {
+    "checkpoint": "Reblur_best_model.pth",
+    "max_absolute_output_difference": 0.0,
+    "input_size": 32
+  }
+]

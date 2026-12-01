@@ -1,0 +1,21 @@
+{
+  ".gitignore": "a82ac1e19bf341d183e6366159c1b4452f5622f86d5b2ab6b686d8f503cb73e6",
+  "checkpoint_validation.json": "bf73b095a60b0b1c0f5779fabf4e2113d949ca00dcc957fadb0d312112540c18",
+  "config.py": "e2848bc02ef17a98564ccab2f5ff056d4a590c31d38ba0d8b88f7d53af459b78",
+  "data.py": "61fdd5f324da9c69d0c1731921f6c2ce0204eb520cdbc324fa8b3d9ebdb0ffe6",
+  "losses.py": "8eed42d3467084fb6b11ceaf047bc10fda259fc5f733ba46a3818146a647c4fd",
+  "metric_regression.json": "2e9e64301e33aafaa47e0daa80d0a1b94f877f3566c763146291de9a032eb5d3",
+  "model.py": "e96c8fbc38380cbeccf651ff31243d4c57df80d72790fb9f4e7e1ce93314c787",
+  "prepare.py": "d588986fd3eaa0c937d085922cbb4342b67b0e7679b3d406cf783d963ecb622e",
+  "README.md": "f30876ee1c9cec66f8eb97bfa76201c5a8bdb2eed8b44617223886dd34d4eef8",
+  "reference_model_comparison.json": "4b525b80722369d34eff075f391c0557a671837a6be9fb8b43596c80fb5f9f2e",
+  "requirements.txt": "e21e22e70bd2d9b5deb7078fd1ddf90e3ac1784a87c1e8754764a001e320b3a6",
+  "test.py": "fa41a04255078e642eb332268054e63122295c5a99663c0e36a9be50caa3b632",
+  "test_release.py": "8c14eda15df090dfdf1217c6a791c24e8b5135ee80f43ea157dc2ff76b6b749f",
+  "train.py": "51396ada12ee5aadb571f4604ed6ad861fd4a48c6a697182dbec637e695dd67a",
+  "utils/__init__.py": "5f193e3bc8eb8591e632ee041eb00c17c28a606f5fc1a193200e21b599997849",
+  "utils/checkpoint.py": "39de253439aff4e1412318ffec39540e4e6e50549bf0c13b2e567d7ae5d2d3d3",
+  "utils/metrics.py": "e1ad58894e62c56fccba665ed49e1f566503c7b4c134a91a02ae9b386e72065d",
+  "VALIDATION.md": "2eb9169aaa972a0229805acdff2a924d00a31d5ad0faf7979d59f7d8be8704f0",
+  "verify_checkpoints.py": "58497f837f42270de634e40b2143184c82e3bd5c14f10a20421fc6c9dbafca08"
+}

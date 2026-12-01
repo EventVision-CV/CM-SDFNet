@@ -1,0 +1,12 @@
+{
+  "reference": {
+    "PSNR": 30.45878042700607,
+    "SSIM": 0.9943426847457886
+  },
+  "release": {
+    "PSNR": 30.45878042700607,
+    "SSIM": 0.9943426847457886
+  },
+  "gaussian_backend": "equivalent normalized NumPy Gaussian in isolated test only; OpenCV absent",
+  "device": "cuda:0"
+}
